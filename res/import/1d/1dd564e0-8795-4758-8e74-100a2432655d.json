@@ -1,0 +1,1 @@
+{"__type__":"cc.Material","_name":"Lambertian","_effectAsset":{"__uuid__":"07ScAdXmlM16pdP1OrRMVV"},"_defines":{"USE_TEXTURE":true},"_props":{"normalMap":null,"lightPos":{"__type__":"cc.Vec4","x":2,"z":3}}}

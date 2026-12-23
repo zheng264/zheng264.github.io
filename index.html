@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>正中靶心·GM版</title>
+  <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="正中靶心">
+  <meta name="full-screen" content="yes">
+  <meta name="screen-orientation" content="portrait">
+  <meta name="x5-fullscreen" content="true">
+  <meta name="360-fullscreen" content="true">
+  <style>
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: #000; -webkit-user-select: none; user-select: none;
+      -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+      touch-action: none;
+    }
+    #GameDiv { position: fixed; inset: 0; width: 100%; height: 100%; background: #000; }
+    #GameCanvas { display: block; width: 100%; height: 100%; outline: none; }
+    #zzbx-loading {
+      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      color: #f3d28a; background: #0b0b0d; z-index: 10; text-align: center;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div id="GameDiv" cc_exact_fit_screen="true">
+    <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99"></canvas>
+  </div>
+  <div id="zzbx-loading">正在加载正中靶心…</div>
+
+  <script src="src/settings.js" charset="utf-8"></script>
+  <script src="cocos2d-js.js" charset="utf-8"></script>
+  <script src="src/project.js" charset="utf-8"></script>
+  <script src="src/zzbx-shim.js" charset="utf-8"></script>
+  <script src="src/gm_payload.js" charset="utf-8"></script>
+  <script src="src/assets/Script/Native.js" charset="utf-8"></script>
+  <script src="src/assets/Script/lib/GameSubLogic.js" charset="utf-8"></script>
+  <script src="src/assets/Script/lib/k-cocos.js" charset="utf-8"></script>
+  <script src="src/assets/Script/lib/md5.js" charset="utf-8"></script>
+  <script src="src/assets/Script/lib/protobuf-library.js" charset="utf-8"></script>
+  <script src="src/assets/Script/src/GameLogic.js" charset="utf-8"></script>
+  <script src="src/main.js" charset="utf-8"></script>
+</body>
+</html>
